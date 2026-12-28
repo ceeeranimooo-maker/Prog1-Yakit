@@ -1,0 +1,1 @@
+# Python 3.12 ile test edildi. Harici paket gerektirmez.
